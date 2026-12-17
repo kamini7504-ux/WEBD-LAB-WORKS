@@ -1,0 +1,63 @@
+/* Whole page */
+body {
+  font-family: Arial, sans-serif;   /* font */
+  background-color:white;    
+  margin: 0;
+}
+
+/* Black header bar */
+.header {
+  background-color: black;
+  color: white;                     /* text color */
+  text-align: center;
+  font-size: 22px;
+  padding: 10px;                    /* space inside */
+  margin: 10px;                     /* space outside */
+}
+
+/* Product card */
+.card {
+  width: 290px;                     /* width */
+  margin: 10px auto;                /* auto = center the card */
+  padding: 8px;
+  background-color: white;
+  border: 1px solid lightgray;      /* border */
+}
+
+/* Gray box behind the t-shirt */
+.image-box {
+  height: 140px;                    /* height */
+  background-color: whitesmoke;
+}
+
+/* Text inside the card */
+h3 {
+  font-size: 12px;
+}
+
+.description {
+  font-size: 9px;
+  color: gray;
+}
+
+.new-price {
+  color: green;
+  font-weight: bold;
+  font-size: 11px;
+}
+
+.old-price {
+  color: gray;
+  font-size: 9px;
+  text-decoration: line-through;    /* cut line over old price */
+}
+
+/* Blue button */
+button {
+  width: 100%;
+  padding: 8px;
+  background-color: blue;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
